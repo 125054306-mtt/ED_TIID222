@@ -67,7 +67,7 @@ class ListEnlazada:
         while(actual):
 
             #Con esta línea ímprimimos nuestra lista sin saltos de línea
-            print(actual.numero, "→", end=" ")
+            print(actual.numero, "→", end=" –")
 
             #Avanzamos al siguiente nodo y ahora ese será el actual
             actual = actual.siguiente
